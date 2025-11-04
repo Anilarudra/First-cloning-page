@@ -1,0 +1,133 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.nav-section{
+    height:190px;
+    width:100%;
+    position: sticky;
+    color: white;
+    top:0px;
+    z-index: 1;
+    
+}
+
+.main-nav{
+    display: flex;
+    height: 120px;
+    background-color: rgb(226, 214, 197);
+    font-size: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+    color: black;
+    cursor: pointer;
+
+}
+.nav-2{
+    display: flex;
+    height: 70px;
+    background-color: white;
+    font-size: 30px;
+    align-items: center;
+    justify-content: space-evenly;
+    color:black;
+    cursor: pointer;
+}
+.outlet-div{
+    
+    padding:10px;
+    border-radius: 10px;
+}
+.input{
+    height: 50px;
+    width: 400px;
+    border-radius: 10px;
+    border: 2px solid orange;
+    padding-left: 10px;
+    
+}
+input::placeholder{
+    font-size: 20px;
+}
+.main{
+    height:1800px;
+    width:100%;
+    border: 5px solid none;
+    background-color:#fff4eb;
+    
+    
+}
+.snacks{
+
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 40px;
+    color: orangered;
+    gap:10px;
+}
+.snack-type{
+    margin-left: 30px;
+    border: 2px solid orangered;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.items{
+    margin-right:100px ;
+    display: grid;
+    align-items: center;
+    justify-content: space-evenly;
+    grid-template-columns: repeat(4,400px);
+    font-size: 35px;
+    color: black;
+    gap:50px;
+}
+.item{
+    border: 5px solid none;
+    border-radius: 30px;
+    height: 680px;
+    width: 510px;
+    cursor: pointer;
+}
+
+button{
+    color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    height:60px;
+    width:480px;
+    font-size: 30px;
+    background-color: orangered;
+    cursor: pointer;
+    border-radius: 10px;
+    border:2px solid orangered;
+}
+
+.footer{
+    height: 200px;
+    width: 100%;
+    background-color:white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: black;
+    
+}
+ul{
+    list-style: none;
+    font-size: 25px;
+    
+}
+.subscribe-input{
+    height: 40px;
+    width: 500px;
+    border-radius: 10px;
+    border: 2px solid orange;
+    padding-left: 10px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
